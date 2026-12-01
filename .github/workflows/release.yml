@@ -316,7 +316,13 @@ jobs:
 
       - name: Build
         shell: bash
-        run: npx tauri build --ci
+        run: |
+          set -o pipefail
+          npx tauri build --ci 2>&1 | tee "$RUNNER_TEMP/tauri-build.log"
+
+      - name: Verify bundle type
+        shell: bash
+        run: bash scripts/verify-bundle-type.sh "$RUNNER_TEMP/tauri-build.log" src-tauri/target/release/bundle
 
       - name: Collect bundles
         shell: bash
