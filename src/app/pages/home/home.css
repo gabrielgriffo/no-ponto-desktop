@@ -24,10 +24,10 @@
 }
 
 :host([data-state="extra"]) {
-  --state: #6E5CF6;
-  --state-soft: #8474F7;
-  --state-deep: #4330C9;
-  --state-tint: #EEEBFE;
+  --state: #E12120;
+  --state-soft: #E64241;
+  --state-deep: #A30E0E;
+  --state-tint: #FBE4E4;
 }
 
 .header {
