@@ -19,6 +19,13 @@
 
 </div>
 
+> [!WARNING]
+> **Atualização automática no Linux:** nas versões **0.2.0 a 0.13.1**, instaladas pelo `.deb` ou pelo `.rpm`, o botão de atualizar falha com a mensagem "Não foi possível instalar a atualização". A correção está na **0.13.2** e nas versões seguintes.
+>
+> Se você usa uma dessas versões antigas, atualize manualmente uma única vez: feche o No Ponto, baixe o pacote mais recente na [página de releases](https://github.com/gabrielgriffo/no-ponto-desktop/releases/latest) e instale por cima da versão atual. Suas configurações são mantidas.
+>
+> Depois disso, as próximas versões são instaladas normalmente pela tela Sobre das configurações. Quem usa o AppImage não teve esse problema.
+
 Importe os registros do dia com um clique e o No Ponto mostra quanto falta, quanto já foi e a que
 horas você pode sair. Ele fica na bandeja acompanhando o expediente e avisa com um alarme quando a
 jornada termina. Tudo roda na sua máquina, direto contra a API do PontoMais, sem servidor no meio.
